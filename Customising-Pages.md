@@ -28,7 +28,7 @@ For example, to display a Font Awesome icon for a page with the route `foobar`, 
 
 /* apply font icon styling */
 .icon-page-foobar > a:before {
-	content: "\f086"; /* https://fortawesome.github.io/Font-Awesome/cheatsheet/ */
+	content: "\f086"; /*https://fortawesome.github.io/Font-Awesome/cheatsheet/*/
 	font: normal normal normal 14px/1 FontAwesome;
 	display: inline-block;
 	width: 1.28571429em;
